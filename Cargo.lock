@@ -246,6 +246,6 @@ dependencies = [
 
 [[package]]
 name = "winsafe"
-version = "0.0.29"
+version = "0.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9ef0ffc427f045c0cc9ebffd6f4f91153dcd2a1547b5c3c29ee3f541e16e95c6"
+checksum = "717c725a4e192aaabfdb062f87255752a0b4c1ecac932154d986e84ff2995ad1"
